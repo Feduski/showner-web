@@ -1,0 +1,131 @@
+*{
+	padding: 0px;
+	margin: 0px;
+}
+#general{
+	margin-top: 0px;
+	background-color: pink;
+	width: 100%;
+	height: 700px;
+}
+#info{
+	background-color:  #11022B;
+	width: 100%;
+	height: 100%;
+}
+
+#imagenbanner{
+	width: 100%;
+	height: 100%;
+}
+#divsup{
+	background-color: #000000; 
+	width:100%;
+	height:150px;
+	position: absolute;
+}
+#posicionamiento{
+	background-color: #11022B;
+	margin-top: 100%;
+	width: 640px; 
+	height: 360px;
+	margin-left: 300px;
+}
+#banner{
+	background-color: black;
+	margin-right: 22.5%;
+	margin-left: 22.5%;
+	float: top;
+	position: absolute;
+	height:150px;
+}
+#Portada{
+	background-color: blue;
+	width: 276px;
+	height: 405px; 
+	background-color: #11022B; 
+	float: left;
+}
+#imagenportada{
+	float: left;
+ 	width: 90%;
+ 	height: 90%;
+ 	margin-top: 7%;
+ 	margin-left: 5%;
+}
+#Video{
+	background-color: #11022B;
+	float: left;
+	width: 100%;
+	height: 675px;
+	float: left;
+}
+
+#novedades{
+	background-color: blue;
+	width: 100%;
+	height: 150px; 
+}
+#body{
+	margin-top: 0px;
+	background-color: black;
+	width: 150px;
+	height: 100%; 
+	float: left;
+}
+#header{
+	float: left;
+	float:top;
+	width: 130px;
+	font-family: arial;
+}
+ul, ol {
+	list-style: none;
+}
+.nav li a{
+ 	background-color: black;
+ 	color: #03F2FF;
+ 	text-decoration: #03F2FF;
+ 	padding: 10px 15px;
+ 	display: block;
+}
+.nav li a:hover{
+ 	background-color:#120220;
+}
+
+.nav li ul{ 
+ 	display: none;
+ 	position: relative;
+}
+.nav li:hover > ul{
+	display: block;
+	margin-left: 20%; 
+}
+.nav li ul li{
+	position: relative;
+}
+
+body {
+  background-color: white;
+}
+
+h1 {
+  color: #03a3ff;
+  text-align: center;
+  font-family: monospace;
+}
+h3 {
+  color: #03a3ff;
+  text-align: left;
+  font-family: serif;
+  font-size: 20px;
+}
+p {
+  font-family: verdana;
+  font-size: 20px;
+}
+
+
+#titulo	{
+	color: #03a3ff;
+}

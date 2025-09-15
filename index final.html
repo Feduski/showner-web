@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Showner</title>
+	<link rel="stylesheet" type="text/css" href="css\style final.css">
+	<link rel="icon" href="imagenes\favicon.png" type="image/png" sizes="16x16">
+</head>
+<body>
+	<div id="general">
+		<div id="divsup">
+			<div id="banner">
+				<img id="imagenbanner" src="imagenes\banner.jpg">
+			</div>
+			<div id="header">
+				<ul class="nav">
+					<li><a href="index final.html">Home</a></li>
+					<li id="peliwidth"><a href="">Peliculas</a>
+						<ul>
+							<li class="peliculaswidth"><a href="">Animacion</a></li>
+							<li class="peliculaswidth"><a href="">Accion</a></li>
+							<li class="peliculaswidth"><a href="">Comedia</a></li>
+						</ul>
+					</li>
+					<li id="seriewidth"><a href="">Series </a>
+						<ul>
+							<li class="serieswidth"><a href="">Animacion</a></li>
+							<li class="serieswidth"><a href="">Acción</a></li>
+							<li class="serieswidth"><a href="">Comedia</a></li>
+						</ul>
+					</li>
+					<li><a hreft="">Contactos</a>
+						<ul>
+							<li class="contacto"><a href="https://www.instagram.com/fedee_gaarcia/">Fede</a></li>
+							<li class="contacto"><a href="https://www.instagram.com/lucas_barreto04/">Lucas</a></li>
+						</ul>
+					</li>
+				</ul>	
+			</div>
+			<div id="logeo">
+				<button onclick="document.getElementById('id01').style.display='block'" style="width:auto;">Ingresar</button>
+
+				<div id="id01" class="modal">
+				  
+				  <form class="modal-content animate" action="/action_page.php" method="post">
+				    <div class="imgcontainer">
+				      <span onclick="document.getElementById('id01').style.display='none'" class="close" title="Close Modal">&times;</span>
+					</div>
+				    <div class="container">
+				      <label for="uname"><b>Usuario</b></label>
+				      <input type="text" placeholder="Ingrese usuario" name="uname" required>
+
+				      <label for="psw"><b>Contraseña</b></label>
+				      <input type="password" placeholder="Ingrese contraseña" name="psw" required>
+				        
+				      <button type="submit">Logear</button>
+				      <label>
+				        <input type="checkbox" checked="checked" name="remember"> Recordame
+				      </label>
+				    </div>
+				  </form>
+				</div>
+
+				<script>
+				// Get the modal
+				var modal = document.getElementById('id01');
+
+				// When the user clicks anywhere outside of the modal, close it
+				window.onclick = function(event) {
+				    if (event.target == modal) {
+				        modal.style.display = "none";
+				    }
+				}
+				</script>
+			</div>
+		</div>
+		
+		<div id="divcentral">
+			<h3 class="title"><u>Peliculas</u></h3>
+				<div id="pelicula1">
+					<a title="EndGame" href="menu\EndGame.html"><img class="imagen" src="imagenes\EndGame.jpg" alt="EndGame" /></a>
+				</div>
+				<div id="pelicula2">
+					<a title="Before We Go" href="menu\BeforeWeGo.html"><img class="imagen" src="imagenes\BeforeWeGo.jpg" alt="Before We Go" /></a> 
+				</div>
+				<div id="pelicula3">
+					<a title="The Red Sea Diving Resort" href="menu\TheRed.html"><img class="imagen" src="imagenes\TheRedSeaDivingResort.jpg" alt="TheRedSeaDivingResort"/></a>
+				</div><br>
+			<h3 id="seriesa"><u>Series</u></h3>
+				<div id="serie1"> 
+					<a title="Arrow" href="menu\Arrow.html"><img class="imagen" src="imagenes\Arrow.png" alt="Arrow" /></a>
+				</div>
+				<div id="serie2">
+					<a title="Flash" href="menu\Flash.html"><img class="imagen" src="imagenes\Flash.png" alt="Flash" /></a> 
+				</div>
+				<div id="serie3">
+					<a title="Super Girl" href="menu\SuperGirl.html"><img class="imagen" src="imagenes\SuperGirl.jpg" alt="Super Girl"/></a>
+				</div>
+		</div>
+	</div>
+</body>
+</html>

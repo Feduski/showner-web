@@ -1,0 +1,236 @@
+*{ 
+	padding:0px;
+	margin: 0px;
+}
+#general{
+	background-color: black;
+	width:100%;
+	height:100%;
+}
+#divsup{
+	background-color: black; 
+	width:100%;
+	height:150px;
+}
+#banner{
+	background-color: black;
+	margin-right:22.5%;
+	margin-left:22.5%;
+	height:150px;
+	float: top;
+}
+#imagenbanner{
+	width: 100%;
+	height: 100%;
+}
+#divcentral{
+	background-color: #11022B;	
+	width: 70%;
+	height: 800px;
+	margin-left: 15%;
+	margin-right: 15%;
+	margin-top: 0%;
+
+}
+#pelicula1{
+	background-color: #11022B;
+	width:200px; 
+	height:250px;
+	padding-left: 125px;
+	padding-top: 10px;
+	position: absolute;
+}
+#pelicula2{
+	background-color: #11022B;
+	width:200px; 
+	height:250px;
+	margin-left:375px;
+	margin-top: 10px;
+	position: absolute;
+}
+#pelicula3{
+	background-color: #11022B;
+	width:200px; 
+	height:250px;
+	margin-left: 625px;
+	margin-top: 10px;
+	position: absolute;
+}
+#serie1{
+	background-color: #11022B;
+	width:200px; 
+	height:250px;
+	padding-left: 125px;
+	padding-top: 10px;
+	position: absolute;
+}
+#serie2{
+	background-color: #11022B;
+	width:200px; 
+	height:250px;
+	margin-left: 375px;
+	margin-top: 10px;
+	position: absolute;
+}
+#serie3{
+	background-color: #11022B;
+	width:200px; 
+	height:250px;
+	margin-left: 625px;
+	margin-top: 10px;
+	position: absolute;
+}
+.imagen {
+	width:100%; 
+	height:100%;
+
+}
+.title{
+	color: white;
+	margin-left: 10px;
+	padding-top: 20px;
+	font-family: sans-serif;
+	font-family: monospace;
+}
+
+#seriesa{
+	color: white;
+	margin-left: 10px;
+	padding-top: 250px;
+	font-family: sans-serif;
+	font-family: monospace;
+}
+
+#header{
+	float: left;
+	float:top;
+	width: 130px;
+	font-family: arial;
+}
+ul, ol {
+	list-style: none;
+}
+.nav li a{
+ 	background-color: black;
+ 	color: #03F2FF;
+ 	text-decoration: #03F2FF;
+ 	padding: 10px 15px;
+ 	display: block;
+}
+.nav li a:hover{
+ 	background-color:#120220;
+}
+
+.nav li ul{ 
+ 	display: none;
+ 	position: relative;
+}
+.nav li:hover > ul{
+	display: block;
+	margin-left: 20%; 
+}
+.nav li ul li{
+	position: relative;
+}
+
+
+#logeo{
+	margin-right: 1%;
+	margin-top: 0%;
+	float: right;
+	width: 10%;
+	height: 40%;
+	background-color: black;
+
+}
+
+body {font-family: Arial, Helvetica, sans-serif;}
+
+/* Full-width input fields */
+input[type=text], input[type=password] {
+  width: 100%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+/* Set a style for all buttons */
+button {
+  background-color: #842898;
+  color: white;
+  padding: 14px 20px;
+  margin: 8px 0;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+.container {
+  padding: 16px;
+}
+
+span.psw {
+  float: right;
+  padding-top: 16px;
+}
+
+/* The Modal (background) */
+.modal {
+  display: none; /* Hidden by default */
+  position: fixed; /* Stay in place */
+  z-index: 1; /* Sit on top */
+  left: 0;
+  top: 0;
+  width: 100%; /* Full width */
+  height: 100%; /* Full height */
+  overflow: auto; /* Enable scroll if needed */
+  background-color: rgb(0,0,0); /* Fallback color */
+  background-color: rgba(0,0,0,0.4); /* Black w/ opacity */
+  padding-top: 60px;
+}
+
+/* Modal Content/Box */
+.modal-content {
+  background-color: #9364B9;
+  margin: 5% auto 15% auto; /* 5% from the top, 15% from the bottom and centered */
+  border: 1px solid #888;
+  width: 80%; /* Could be more or less, depending on screen size */
+  position: relative;
+}
+
+/* The Close Button (x) */
+.close {
+  position: absolute;
+  right: 25px;
+  top: 0;
+  color: #000;
+  font-size: 35px;
+  font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+  color: red;
+  cursor: pointer;
+}
+
+/* Add Zoom Animation */
+.animate {
+  -webkit-animation: animatezoom 0.6s;
+  animation: animatezoom 0.6s
+}
+
+@-webkit-keyframes animatezoom {
+  from {-webkit-transform: scale(0)} 
+  to {-webkit-transform: scale(1)}
+}
+  
+@keyframes animatezoom {
+  from {transform: scale(0)} 
+  to {transform: scale(1)}
+}

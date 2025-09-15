@@ -1,0 +1,74 @@
+*{ 
+	padding:0px;
+	margin: 0px;
+}
+#general{
+	background-color: black;
+	width:100%;
+	height:100%;
+}
+#divsup{
+	background-color: red; 
+	width:100%;
+	height:150px;
+}
+#banner{
+	background-color: green;
+	margin-right:22.5%;
+	margin-left:22.5%;
+	height:150px;
+	float: top;
+}
+#imagenbanner{
+	width: 100%;
+	height: 100%;
+}
+#divcentral{
+	background-color: #11022B;	
+	width: 70%;
+	height: 800px;
+	margin-left: 15%;
+	margin-right: 15%;
+}
+
+#header{
+	float: left;
+	margin-top: 150px;
+	width: 130px;
+	font-family: arial;
+}
+ul, ol {
+	list-style: none;
+}
+.nav li a{
+ 	background-color: black;
+ 	color: #03F2FF;
+ 	text-decoration: #03F2FF;
+ 	padding: 10px 15px;
+ 	display: block;
+}
+.nav li a:hover{
+ 	background-color:#120220;
+}
+
+.nav li ul{ 
+ 	display: none;
+ 	position: relative;
+}
+.nav li:hover > ul{
+	display: block;
+	margin-left: 20%; 
+}
+.nav li ul li{
+	position: relative;
+}
+
+#pelicula1{
+	background-color: purple;
+	width:200px; 
+	height:250px;
+}
+#imagen {
+	width: 100%; 
+	height:100%;
+}
